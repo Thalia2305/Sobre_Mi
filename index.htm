@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Personal - Thalia Espínola Hernández</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-info fixed-top">
+        <a class="navbar-brand font-italic" href="#inicio">Thalia Espínola</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" class="Banner">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link font-italic" href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link font-italic" href="#sobremi">Sobre mí</a></li>
+                <li class="nav-item"><a class="nav-link font-italic" href="#experiencia">Experiencia</a></li>
+                <li class="nav-item"><a class="nav-link font-italic" href="#habilidades">Habilidades</a></li>
+                <li class="nav-item"><a class="nav-link font-italic" href="#momentos">Momentos</a></li>
+                <li class="nav-item"><a class="nav-link font-italic" href="#contacto">Contacto</a></li>
+            </ul>
+            <form class="form-inline ml-3">
+                <input class="form-control mr-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+                <button class="btn btn-outline-info my-2 my-sm-0" type="submit">Buscar</button>
+            </form>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <section id="inicio" class="d-flex align-items-center justify-content-center pastel-banner">
+        <div class="banner-rosa text-white text-center"></div>
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <!-- Texto -->
+                <div class="col-md-6 text-left text-dark">
+                    <h1 class="font-italic nombre">Thalia Espínola Hernández</h1>
+                    <h3 class="font-italic">Desarrolladora Full Stack Jr.</h3>
+                    <p class="lead font-italic">
+                        Estudiante de Ingeniería en Tecnologías de Manufactura y en formación en Generation México 🚀
+                    </p>
+                    <a href="#contacto" class="btn btn-primary btn-lg mt-3">Contáctame</a>
+                </div>
+                <!-- Foto -->
+                <div class="col-md-6 text-center">
+                    <img src="./img/mi-foto.jpg" class="rounded-circle img-fluid shadow-lg mi-foto" alt="Logo" width="100" class="d-inline-block align-text-top">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobremi" class="container py-5">
+        <h2 class="text-center font-italic mb-4">Sobre mí</h2>
+        <p class="text-center">
+            Soy apasionada de la tecnología, con experiencia en diseño y desarrollo de proyectos en ingeniería y formación como desarrolladora Full Stack. Me motiva aprender, mejorar constantemente y aportar soluciones innovadoras.
+        </p>
+    </section>
+
+    <!-- Experiencia -->
+    <section id="experiencia" class="container py-5">
+        <h2 class="text-center font-italic mb-4">Mi Experiencia</h2>
+        <div class="accordion" id="accordionExperiencia">
+            <div class="card">
+                <div class="card-header" id="headingOne">
+                    <h2 class="mb-0">
+                        <button class="btn btn-link btn-block text-left font-italic" type="button" data-toggle="collapse" data-target="#collapseOne">
+                            Ingeniería en Tecnologías de Manufactura
+                        </button>
+                    </h2>
+                </div>
+                <div id="collapseOne" class="collapse" data-parent="#accordionExperiencia">
+                    <div class="card-body">
+                        Experiencia con diseño, manufactura y análisis de piezas mecánicas, incluyendo uso de SolidWorks y AutoCAD.
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header" id="headingTwo">
+                    <h2 class="mb-0">
+                        <button class="btn btn-link btn-block text-left font-italic" type="button" data-toggle="collapse" data-target="#collapseTwo">
+                            Formación en Generation México
+                        </button>
+                    </h2>
+                </div>
+                <div id="collapseTwo" class="collapse" data-parent="#accordionExperiencia">
+                    <div class="card-body">
+                        Actualmente en formación como desarrolladora Full Stack, con proyectos prácticos en Java, HTML, CSS y más.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="container py-5">
+        <h2 class="text-center font-italic mb-4">Mis Habilidades</h2>
+        <div class="row">
+            <!-- Técnicas -->
+            <div class="col-md-6 mb-4">
+                <h4 class="text-center mb-3 font-italic">Técnicas</h4>
+                <ul class="list-group shadow card-zoom rounded">
+                    <li class="list-group-item bg-primary text-white">HTML</li>
+                    <li class="list-group-item bg-success text-white">CSS</li>
+                    <li class="list-group-item bg-info text-white">Java</li>
+                    <li class="list-group-item bg-warning text-dark">SolidWorks</li>
+                    <li class="list-group-item bg-danger text-white">AutoCAD</li>
+                </ul>
+            </div>
+            <!-- Blandas -->
+            <div class="col-md-6 mb-4">
+                <h4 class="text-center mb-3 font-italic">Blandas</h4>
+                <ul class="list-group shadow card-zoom rounded">
+                    <li class="list-group-item bg-secondary text-white">Trabajo en equipo</li>
+                    <li class="list-group-item bg-dark text-white">Comunicación efectiva</li>
+                    <li class="list-group-item bg-primary text-white">Adaptabilidad</li>
+                    <li class="list-group-item bg-success text-white">Liderazgo</li>
+                    <li class="list-group-item bg-info text-white">Resolución de problemas</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrusel de Momentos -->
+    <section id="momentos" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 font-italic">Momentos Conmemorativos de Mi Vida</h2>
+            <div id="carruselMomentos" class="carousel slide" data-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active"><img src="./img/graduacion.jpg" class="d-block w-100 carrusel-img rounded shadow-sm" alt="graduacion"></div>
+                    <div class="carousel-item"><img src="img/familia.jpg" class="d-block w-100 carrusel-img rounded shadow-sm" alt="Familia"></div>
+                    <div class="carousel-item"><img src="./img/viaje.jpg" class="d-block w-100 carrusel-img rounded shadow-sm" alt="viaje"></div>
+                    <div class="carousel-item"><img src="./img/conferencia.jpg" class="d-block w-100 carrusel-img rounded shadow-sm" alt="conferencia"></div>
+                    <div class="carousel-item"><img src="./img/amigos.jpg" class="d-block w-100 carrusel-img rounded shadow-sm" alt="amigos"></div>
+                    <div class="carousel-item"><img src="./img/proyecto.jpg" class="d-block w-100 carrusel-img rounded shadow-sm" alt="proyecto"></div>
+                    <div class="carousel-item"><img src="./img/logro.jpg" class="d-block w-100 carrusel-img rounded shadow-sm" alt="logro"></div>
+                </div>
+                <a class="carousel-control-prev" href="#carruselMomentos" role="button" data-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </a>
+                <a class="carousel-control-next" href="#carruselMomentos" role="button" data-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="text-center py-5 bg-dark text-light">
+        <h2 class="font-italic">Contacto</h2>
+        <p>Puedes escribirme a: <strong>thaliaespinolahernandez@gmail.com</strong></p>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script personalizado -->
+    <script src="js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+body { 
+  scroll-behavior: smooth;
+  font-family: 'Arial', sans-serif;
+  background: #f9f5f0;
+}
+
+/* Banner pastel */
+.pastel-banner {
+  height: 100vh;
+  background: linear-gradient(to right, #8309b3, #7e15e0, #5508bb);
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* Centra el contenido verticalmente */
+  overflow: hidden; /* Evita que la imagen se desborde */
+}
+
+
+.nombre {
+  font-size: 2.8rem;
+  font-style: italic;
+  font-weight: bold;
+  animation: fadeIn 2s ease-in-out;
+  text-align: center;
+}
+
+/* Zoom tarjetas */
+.card-zoom {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-zoom:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Carrusel */
+.carrusel-img {
+  max-height: 50px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.carousel-item img:hover {
+  transform: scale(1.05);
+  border-radius: 5px;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+h2, h4 {
+  font-style: italic;
+  font-weight: bold;
+}
